@@ -641,7 +641,7 @@ export function MiniBrowser() {
         <i />
         <i />
         <i />
-        <div className="url">apexfinance.ng</div>
+        <div className="url">thriftsavings.ng</div>
       </div>
       <div className="mb-hero">
         <img src="./assets/hero-spheres.webp" alt="" />

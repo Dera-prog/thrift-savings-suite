@@ -55,7 +55,7 @@ test('checkout returns the provider authorization URL for the requested referenc
     email: 'ada@example.com',
     amountMinor: 500_000,
     reference: 'APX-1',
-    callbackUrl: 'https://apex-finance-desktop.vercel.app/wallet',
+    callbackUrl: 'https://thrift-savings-desktop.vercel.app/wallet',
     owner: 'demo',
   });
 

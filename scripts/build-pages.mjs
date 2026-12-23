@@ -5,7 +5,7 @@ import path from 'node:path';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const OUT = path.join(ROOT, 'dist-pages');
 const SITE = process.env.PAGES_BASE_PATH || '/thrift-savings-suite';
-const API = process.env.PAGES_API_BASE || 'https://apex-finance-api-ruddy.vercel.app';
+const API = process.env.PAGES_API_BASE || 'https://thrift-savings-api.vercel.app';
 const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm';
 
 const run = (args, env = {}) =>

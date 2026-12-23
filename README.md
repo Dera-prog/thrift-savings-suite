@@ -6,10 +6,10 @@ A four-surface product suite for a fictional Nigerian savings-and-investing app:
 
 | Surface | URL | What it is |
 | --- | --- | --- |
-| Case study | [apex-finance-case-study.vercel.app](https://apex-finance-case-study.vercel.app) | The design case study: problem, process, decisions and outcomes |
-| Website | [apex-finance-website.vercel.app](https://apex-finance-website.vercel.app) | Marketing site for the product |
-| Desktop app | [apex-finance-desktop.vercel.app](https://apex-finance-desktop.vercel.app) | Desktop web app demo |
-| Mobile PWA | [apex-finance-mobile.vercel.app](https://apex-finance-mobile.vercel.app) | Installable mobile app demo |
+| Case study | [thrift-savings-case-study.vercel.app](https://thrift-savings-case-study.vercel.app) | The design case study: problem, process, decisions and outcomes |
+| Website | [thrift-savings-website.vercel.app](https://thrift-savings-website.vercel.app) | Marketing site for the product |
+| Desktop app | [thrift-savings-desktop.vercel.app](https://thrift-savings-desktop.vercel.app) | Desktop web app demo |
+| Mobile PWA | [thrift-savings-mobile.vercel.app](https://thrift-savings-mobile.vercel.app) | Installable mobile app demo |
 
 All four surfaces are also mirrored on GitHub Pages at [dera-prog.github.io/thrift-savings-suite](https://dera-prog.github.io/thrift-savings-suite), built and deployed by `.github/workflows/pages.yml`. Pages serves the static builds; sign-in, balances and writes still go to the live API on Vercel.
 
@@ -130,9 +130,9 @@ Card funding is wired end to end against Paystack test mode and stays off until 
 | --- | --- |
 | `PAYSTACK_SECRET_KEY` | Paystack dashboard → Settings → API Keys & Webhooks, **Test mode** secret key (`sk_test_…`) |
 | `PAYSTACK_PUBLIC_KEY` | Same page, test public key (`pk_test_…`); reserved for an embedded checkout, not used by the server yet |
-| `PAYMENT_RETURN_URL` | Optional; the page Paystack returns the payer to, e.g. `https://apex-finance-desktop.vercel.app/wallet` |
+| `PAYMENT_RETURN_URL` | Optional; the page Paystack returns the payer to, e.g. `https://thrift-savings-desktop.vercel.app/wallet` |
 
-Set the webhook URL to `https://apex-finance-api-ruddy.vercel.app/api/payments/webhook`. For a local API, expose port 4000 with a tunnel and use that URL instead. Paystack's test card is `4084 0840 8408 4081`, CVV `408`, PIN `0000`, OTP `123456`.
+Set the webhook URL to `https://thrift-savings-api.vercel.app/api/payments/webhook`. For a local API, expose port 4000 with a tunnel and use that URL instead. Paystack's test card is `4084 0840 8408 4081`, CVV `408`, PIN `0000`, OTP `123456`.
 
 ## Sandbox keys
 

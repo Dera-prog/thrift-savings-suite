@@ -39,10 +39,10 @@ Case study, marketing site, desktop app and mobile app are all live — link in 
 
 ## First comment
 
-Case study → https://apex-finance-case-study.vercel.app/
-Mobile app → https://apex-finance-mobile.vercel.app/
-Desktop app → https://apex-finance-desktop.vercel.app/
-Marketing site → https://apex-finance-website.vercel.app/
+Case study → https://thrift-savings-case-study.vercel.app/
+Mobile app → https://thrift-savings-mobile.vercel.app/
+Desktop app → https://thrift-savings-desktop.vercel.app/
+Marketing site → https://thrift-savings-website.vercel.app/
 
 ---
 

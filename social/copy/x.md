@@ -51,10 +51,10 @@ A planning-stage case study should show its work, not a victory lap.
 ```text
 All four surfaces are live:
 
-Case study → apex-finance-case-study.vercel.app
-Mobile → apex-finance-mobile.vercel.app
-Desktop → apex-finance-desktop.vercel.app
-Site → apex-finance-website.vercel.app
+Case study → thrift-savings-case-study.vercel.app
+Mobile → thrift-savings-mobile.vercel.app
+Desktop → thrift-savings-desktop.vercel.app
+Site → thrift-savings-website.vercel.app
 ```
 
 ---
@@ -70,7 +70,7 @@ Four live surfaces. One design system. Six weeks.
 
 No invented outcomes: KPIs proposed, rates illustrative, balances sample data.
 
-apex-finance-case-study.vercel.app
+thrift-savings-case-study.vercel.app
 ```
 
 ---

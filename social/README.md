@@ -2,7 +2,7 @@
 
 Everything needed to post the case study on LinkedIn, Instagram and X. Assets are rendered from HTML at each platform's native size, so type stays sharp at full resolution.
 
-Live case study: https://apex-finance-case-study.vercel.app/
+Live case study: https://thrift-savings-case-study.vercel.app/
 
 ---
 

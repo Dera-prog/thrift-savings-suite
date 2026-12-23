@@ -662,7 +662,7 @@ function DesktopBand() {
             <i />
             <i />
             <i />
-            <span>app.apexfinance.ng/overview</span>
+            <span>app.thriftsavings.ng/overview</span>
           </div>
           <div className="band-app">
             <div className="band-side">
